@@ -1,8 +1,8 @@
 # Starward Frontier
 
 [![Make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
-[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/iqbalbeladaz/space-exploration-game/rank.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
-[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/iqbalbeladaz/space-exploration-game/reward.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/iqbalbeladaz/starward-frontier/rank.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/iqbalbeladaz/starward-frontier/reward.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
 
 **Starward Frontier** is a complete, original space exploration game built for the [Make the best space exploration game](https://make.fun/c/best-space-exploration-game-20261204-1200) bounty on [make.fun](https://make.fun/). Pilot the survey ship **SS Wayfarer** across the Ember Reach — a hand-built star system with a burning star, seven planets, two stations, three anomalies and two asteroid belts — and complete the **Grand Survey**: survey all 7 worlds, chart all 3 anomalies, and bring the findings home.
 
